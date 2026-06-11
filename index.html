@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNBB - Club Nacional de Basket Ball</title>
+
+    <style>
+        body {
+            background-image: url("bolso.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        .contenedor {
+            background-color: rgba(0, 0, 0, 0.4);
+            width: 100%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #ff0014;
+        }
+
+        h2 {
+            color: #ff0014;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px black;
+        }
+
+        ul {
+            list-style-position: inside;
+        }
+
+        button {
+            background-color: #ff0014;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        #hora {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th, td {
+            border: 1px solid white;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #E8755D;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1 id="titulo">Club Nacional de Basket Ball</h1>
+
+        <p id="hora"></p>
+
+        <h2>Historia</h2>
+        <p>
+            El Club Nacional de Basket Ball fue fundado en 1936 en Fray Bentos.
+            Es una de las instituciones deportivas más importantes del departamento
+            de Río Negro.
+        </p>
+
+        <h2>Colores</h2>
+        <ul>
+            <li>Blanco</li>
+            <li>Azul</li>
+ <li>rojo</li>
+
+        </ul>
+
+        <img id="fotoClub" src="cnbb.jpg" alt="CNBB">
+
+        <h2>Jugadores destacados</h2>
+        <ul>
+            <li>Gastón "Mágico" Gilardoni</li>
+            <li>Daniel "Cacho" Soria</li>
+            <li>Cristian "Pata" Pereyra</li>
+        </ul>
+
+        <h2>Palmarés</h2>
+
+        <table>
+            <tr>
+                <th>Año</th>
+                <th>Logro</th>
+            </tr>
+            <tr>
+                <td>2007</td>
+                <td>Campeón del Interior</td>
+            </tr>
+            <tr>
+                <td>2025</td>
+                <td>Manda al Fune a la B</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <button onclick="saludar()">Vamo el bolso</button>
+
+        
+           </div>
+
+    <script>
+        function saludar() {
+            alert("Vamo el bolso");
+        }
+
+      
+        setInterval(() => {
+            document.getElementById("hora").innerHTML =
+            new Date().toLocaleTimeString();
+        }, 1000);
+    </script>
+
+</body>
+</html>
